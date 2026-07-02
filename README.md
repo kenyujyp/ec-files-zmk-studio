@@ -2,7 +2,11 @@
 
 this is repository for user manual and modified ZMK STUDIO for my EC PCB
 
-dragon_fly66 is an EC PCB for swap-in replacement of the FC660C EC keyboard.
+all PCB features ZH 1.5 battery connector.
+
+dragonfly_66 is an EC PCB for swap-in replacement of the FC660C EC keyboard.
+
+dragonfly_tkl is wireless EC PCB, for Swagkey transition lite. TL87_jlc_copy is the mounting plate drawing for tkl.
 
 zip archive conrtains ZMK STUDIO dedicated for my ec PCB.
 
