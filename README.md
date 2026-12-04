@@ -10,8 +10,8 @@ dragonfly_65 is wireless EC PCB dedicated for Swagkeys Eave65. ec65_jlc_copy_3.d
 
 dragonfly_tkl is wireless EC PCB, for Swagkey transition lite case. TL87_jlc_copy_3 is the mounting plate drawing for tkl.
 
-zip archive conrtains ZMK STUDIO dedicated for my ec PCB.
+zip archive contains ZMK STUDIO dedicated for my ec PCB.
 
 configuring ec actuation point and power setting is only possible through my modified version of ZMK STUDIO.
 
-plate file contains supported layouts, if you need to cut plate for after market cases, need to add specific plate outline
+plate file contains supported layouts, if you need to cut plate for after market cases, need to add your specific plate outline
